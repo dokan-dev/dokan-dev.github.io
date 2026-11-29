@@ -24,7 +24,7 @@
                   </div>
                   <div id="navbar" class="navbar-collapse collapse">
                      <ul class="nav navbar-nav">
-                        <li class="active"><a href="http://dokan-dev.github.io">Home</a></li>
+                        <li class="active"><a href="https://dokan-dev.github.io">Home</a></li>
                         <li><a href="https://github.com/dokan-dev/dokany/releases">Download</a></li>
                         <li class="dropdown">
                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Getting Help <span class="caret"></span></a>
@@ -34,8 +34,9 @@
                               <li><a href="https://dokan-dev.github.io/dokany-doc/html">API Documentation</a></li>
                               <li class="divider"></li>
                               <li class="dropdown-header">Discussion</li>
+                              <li><a href="https://github.com/dokan-dev/dokany/discussions">GitHub Discussions</a></li>
                               <li><a href="https://github.com/dokan-dev/dokany/issues">Issues</a></li>
-                              <li><a href="https://groups.google.com/forum/#!forum/dokan">Forum</a></li>
+                              <li><a href="https://groups.google.com/g/dokan">Forum</a></li>
                            </ul>
                         </li>
                         <li><a href="#faq">FAQ</a></li>
@@ -89,7 +90,7 @@
                <div class="container">
                   <div class="carousel-caption">
                      <h1>Multiple APIs</h1>
-                     <p>To simplify user mode development, Dokan was wrapped with several languages including C, .NET, Java ...</p>
+                     <p>To simplify user mode development, Dokan was wrapped with several languages including C, .NET, Rust, Java ...</p>
                      <p><a class="btn btn-lg btn-primary" href="#user-api" role="button">Show APIs</a></p>
                   </div>
                </div>
@@ -162,7 +163,7 @@
                <h2 class="featurette-heading">User-mode API. <span class="text-muted">As you like.</span></h2>
                <p class="lead">Dokan User-mode API provides functions to mount/unmount your driver and several callbacks to implement on your application to have a fully working user mode file system driver.</p>
                <p class="lead">
-                  Additionally to the default provided <a href="https://github.com/dokan-dev/dokany/">C</a> library, the API is also available for <a href="https://github.com/dokan-dev/dokan-dotnet">DotNet</a>, <a href="https://github.com/dokan-dev/dokan-java">Java</a>, <a href="https://github.com/dokan-dev/dokan-delphi">Delphi</a> and <a href="https://github.com/dokan-dev/dokan-ruby">Ruby</a>.
+                  Additionally to the default provided <a href="https://github.com/dokan-dev/dokany/">C</a> library, the API is also available for <a href="https://github.com/dokan-dev/dokan-dotnet">DotNet</a>, <a href="https://github.com/dokan-dev/dokan-rust">Rust</a>, <a href="https://github.com/dokan-dev/dokan-java">Java</a>, <a href="https://github.com/dokan-dev/dokan-delphi">Delphi</a> and <a href="https://github.com/dokan-dev/dokan-ruby">Ruby</a>.
                </p>
             </div>
             <div class="col-md-5 col-md-pull-7">
@@ -193,116 +194,92 @@
                      <th> A cryptographically secure file mount using PGP key. </th>
                   </tr>
                   <tr>
-                     <th><strong><a href="https://www.nodrive.cloud/">Nodrive</a></strong></th>
-                     <th> A confidential encrypted cloud storage. </th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://github.com/viciousviper/DokanCloudFS">DokanCloudFS</a></strong></th>
-                     <th> Access to different cloud storage services as virtual driver (OneDriver, Google Drive, MEGA, ...). </th>
+                     <th><strong><a href="https://github.com/ufrisk/MemProcFS">MemProcFS</a></strong></th>
+                     <th> Memory analysis and forensics filesystem mounting memory dumps and live memory as files. </th>
                   </tr>
                   <tr>
                      <th><strong><a href="https://github.com/moosefs/moosefs">MooseFS</a></strong></th>
                      <th> Fault-tolerant, POSIX-compliant, network distributed filesystem</th>
                   </tr>
                   <tr>
-                     <th><strong><a href="http://www.atmo-o.com/">Atmo O</a></strong></th>
-                     <th> Inter & Intra document aliasing</th>
+                     <th><strong><a href="https://github.com/bailey27/cppcryptfs">cppcryptfs</a></strong></th>
+                     <th> Implementation of the gocryptfs encrypted overlay filesystem in C++ for Windows. </th>
                   </tr>
                   <tr>
-                     <th><strong><a href="https://github.com/KerberX/Kortex-Mod-Manager">Kortex Mod Manager</a></strong></th>
-                     <th> Mod manager for various PC games.</th>
+                     <th><strong><a href="https://www.nodrive.cloud/">Nodrive</a></strong></th>
+                     <th> A confidential encrypted cloud storage. </th>
                   </tr>
                   <tr>
-                     <th><strong><a href="https://github.com/DDoSolitary/yasfw">yasfw</a></strong></th>
-                     <th> Yet Another SSHFS for Windows</th>
+                     <th><strong><a href="https://github.com/fiddyschmitt/clonezilla-util">clonezilla-util</a></strong></th>
+                     <th> Mount Clonezilla disk and partition images as virtual drives in Windows. </th>
                   </tr>
                   <tr>
-                     <th><strong><a href="https://github.com/antiufo/Shaman.Dokan.Warc">Shaman.Dokan.Warc</a></strong></th>
-                     <th> Mounts WARC files (web archives) as FS.</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://github.com/antiufo/Shaman.Dokan.Archive">Shaman.Dokan.Archive</a></strong></th>
-                     <th> Mounts 7zip/ZIP/RAR files as FS.</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://github.com/Daniel-Abrecht/fuse-nfs-crossbuild-scripts/">fuse-nfs-crossbuild-scripts</a></strong></th>
-                     <th> fuse-nfs for windows using dokany.</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://github.com/dokan-dev/dokan-sshfs">Dokan SSHFS</a></strong></th>
-                     <th> SSH File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://bitbucket.org/dmilligan/mlvfs">MLVFS</a></strong></th>
-                     <th> Magic Lantern Video File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://github.com/dimov-cz/win-sshfs">Win-SSHFS</a></strong></th>
-                     <th> SSH with SSH.NET File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://github.com/reddy2004/RedFS-Windows-Filesystem">RedFS</a></strong></th>
-                     <th> Single File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://github.com/jetwhiz/encfs4win">encfs4win</a></strong></th>
-                     <th> Encryption File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="http://www.opendedup.org">Opendedup CDFS</a></strong></th>
-                     <th> Deduplication Based File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://github.com/islog/dokan-nfc">Dokan NFC</a></strong></th>
-                     <th> RFID / NFC File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://code.google.com/p/ninefs/">Ninefs</a></strong></th>
-                     <th> 9p File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://code.google.com/p/winunionfs/">WinUnionFS</a></strong></th>
-                     <th> UnionFS-like File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://code.google.com/p/mssqlfs/">MSSQLFS</a></strong></th>
-                     <th> MS SQL File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="http://peonefs.codeplex.com/">PeoneFS</a></strong></th>
-                     <th> Pseudo Encrypted and Obfuscated File System</th>
+                     <th><strong><a href="https://github.com/ProjectMile/Mile.Cirno">Mile.Cirno</a></strong></th>
+                     <th> 9p File System for Windows, with TCP and Hyper-V Socket transport support</th>
                   </tr>
                   <tr>
                      <th><strong><a href="https://github.com/LTRData/DiscUtilsFs/">DiscUtilsFs</a></strong></th>
                      <th> Allows mounting a plethora of filesystems under Windows (and others) using DiscUtils</th>
                   </tr>
                   <tr>
-                     <th><strong><a href="https://code.google.com/p/zfs-win/">ZFS-Win</a></strong></th>
-                     <th> ZFS File System</th>
+                     <th><strong><a href="https://github.com/purelogiccode/SimpleZipDrive">SimpleZipDrive</a></strong></th>
+                     <th> Mount ZIP, 7Z, RAR, TAR, ZArchive, and Xbox XISO archives as virtual drives. </th>
                   </tr>
                   <tr>
-                     <th><strong><a href="http://www.ferrobackup.com/ftpuse/">FtpUse</a></strong></th>
+                     <th><strong><a href="https://github.com/M-Essa11/iphone-drive-windows">iphone-drive-windows</a></strong></th>
+                     <th> Mount iOS app Documents folders as a Windows drive using libimobiledevice and Dokany. </th>
+                  </tr>
+                  <tr>
+                     <th><strong><a href="https://github.com/madeyouclickstudio/OneSync">OneSync</a></strong></th>
+                     <th> Lightweight Windows virtual drive-letter sync client for OneDrive and SharePoint. </th>
+                  </tr>
+                  <tr>
+                     <th><strong><a href="https://github.com/mimidesunya/encfsy">encfsy</a></strong></th>
+                     <th> EncFS encrypted filesystem implementation for Windows using Dokany and Crypto++. </th>
+                  </tr>
+                  <tr>
+                     <th><strong><a href="https://github.com/opendedup/sdfs">Opendedup SDFS</a></strong></th>
+                     <th> Deduplication Based File System</th>
+                  </tr>
+                  <tr>
+                     <th><strong><a href="https://github.com/jetwhiz/encfs4win">encfs4win</a></strong></th>
+                     <th> Encryption File System</th>
+                  </tr>
+                  <tr>
+                     <th><strong><a href="https://github.com/dokan-dev/dokan-sshfs">Dokan SSHFS</a></strong></th>
+                     <th> SSH File System</th>
+                  </tr>
+                  <tr>
+                     <th><strong><a href="https://github.com/DDoSolitary/yasfw">yasfw</a></strong></th>
+                     <th> Yet Another SSHFS for Windows</th>
+                  </tr>
+                  <tr>
+                     <th><strong><a href="https://bitbucket.org/dmilligan/mlvfs">MLVFS</a></strong></th>
+                     <th> Magic Lantern Video File System</th>
+                  </tr>
+                  <tr>
+                     <th><strong><a href="https://www.ferrobackup.com/ftpuse/">FtpUse</a></strong></th>
                      <th> FTP File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://code.google.com/p/chunking-filesystem/">ChunkFS</a></strong></th>
-                     <th> Chunked File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://cuemounter.codeplex.com/">CueMounter</a></strong></th>
-                     <th> Cue File System</th>
-                  </tr>
-                  <tr>
-                     <th><strong><a href="https://code.google.com/p/srcdemo2/">SrcDemo²</a></strong></th>
-                     <th> Render smoother Source Engine videos, faster</th>
                   </tr>
                   <tr>
                      <th><strong><a href="https://github.com/x1nixmzeng/xbox-iso-vfs">xbox-iso-vfs</a></strong></th>
                      <th> Xbox ISO File System</th>
                   </tr>
                   <tr>
-                     <th><strong><a href="https://github.com/ProjectMile/Mile.Cirno">Mile.Cirno</a></strong></th>
-                     <th> 9p File System for Windows, with TCP and Hyper-V Socket transport support</th>
+                     <th><strong><a href="https://github.com/Karandra/Kortex-Mod-Manager">Kortex Mod Manager</a></strong></th>
+                     <th> Mod manager for various PC games.</th>
+                  </tr>
+                  <tr>
+                     <th><strong><a href="https://github.com/antiufo/Shaman.Dokan.Archive">Shaman.Dokan.Archive</a></strong></th>
+                     <th> Mounts 7zip/ZIP/RAR files as FS.</th>
+                  </tr>
+                  <tr>
+                     <th><strong><a href="https://github.com/antiufo/Shaman.Dokan.Warc">Shaman.Dokan.Warc</a></strong></th>
+                     <th> Mounts WARC files (web archives) as FS.</th>
+                  </tr>
+                  <tr>
+                     <th><strong><a href="https://github.com/Daniel-Abrecht/fuse-nfs-crossbuild-scripts/">fuse-nfs-crossbuild-scripts</a></strong></th>
+                     <th> fuse-nfs for windows using dokany.</th>
                   </tr>
                   <tr>
                      <th>...</th>
@@ -330,7 +307,7 @@
                         <div class="panel-body">
                            The Dokan Library project was originally created and maintained by Hiroki Asakawa from 2007 to 2011.<br>
                            It has been maintained from 2011 to 2014 by the community with different fork.<br>
-                           Since 2014, the project is highly maintained by Adrien J. and Maxime C. with the fork Dokany and gracefully code signed by the company <strong>ISLOG</strong>.
+                           Since 2014, the project has been maintained by Adrien J. and Maxime C. under the Dokany fork, with early project and signing support from ISLOG and ongoing support from <strong><a href="https://leosac.com/">Leosac</a></strong>.
                         </div>
                      </div>
                   </div>
@@ -386,19 +363,6 @@
                         </div>
                      </div>
                   </div>
-                  <div class="panel panel-default">
-                     <div class="panel-heading">
-                        <h4 class="panel-title">
-                           <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapse6">What is ISLOG’s relationship to Dokany?</a>
-                        </h4>
-                     </div>
-                     <div id="collapse6" class="panel-collapse collapse">
-                        <div class="panel-body">
-                           The project is supported by <strong>ISLOG</strong> company which provide tools, driver certificate for releases, and other kinds of development materials.
-                           The project is used internally by our company so some features and bug fixes was developed at our business time, but the project is a personal initiative and mainly supported at personal time.
-                        </div>
-                     </div>
-                  </div>
                </div>
             </div>
             <div class="col-md-5 col-md-pull-7">
@@ -411,8 +375,7 @@
                <h2 class="featurette-heading">Support Us. <span class="text-muted">Thank you.</span></h2>
                <p class="lead">Maintaining a Windows driver and its associated libraries requires time and specific knowledge (ok, as always). We focus on stability and improvement but any help (code contribution, testing, issues resolving ...) is highly appreciated.</p>
                <p class="lead">
-                  Dokan reviving through Dokany fork is a personal initiative and we don't get money from it. If you're making a business based on Dokan or just enjoy it, please consider to support the real current developers using <a href="https://www.bountysource.com/teams/dokan-dev/issues">bounties</a>.
-                  Alternatively you can also directly use <a href="https://github.com/dokan-dev/dokany">Github Sponsor button</a>. Be fair.
+                  Dokan reviving through Dokany fork is a personal initiative and we don't get money from it. If you're making a business based on Dokan or just enjoy it, please consider supporting the developers directly via the <a href="https://github.com/dokan-dev/dokany">GitHub Sponsor button</a>. Be fair.
                </p>
             </div>
             <div class="col-md-5">
@@ -435,7 +398,7 @@
                </a>
             </div>
             <div class="col-lg-4 sponsor">
-               <a href="http://www.object-matrix.com/">
+               <a href="https://www.object-matrix.com/">
                   <img class="sponsor-max-logo" src="images/object-matrix-logo.png" alt="">
                   <h2>Object Matrix</h2>
                </a>
@@ -475,7 +438,7 @@
          <!-- FOOTER -->
          <footer>
             <p class="pull-right"><a href="#">Back to top</a></p>
-            <p>A project supported by <a href="http://www.islog.com">ISLOG</a> company.</p>
+            <p>A project supported by <a href="https://leosac.com/">Leosac</a>.</p>
          </footer>
       </div>
       <!-- /.container -->
